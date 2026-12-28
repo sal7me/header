@@ -1,0 +1,10 @@
+header{
+  display:flex;
+  justify-content: space-between;
+  padding: 14px;
+  background-color: aquamarine;
+}
+nav{
+  display: flex;
+  gap: 15px;
+}
